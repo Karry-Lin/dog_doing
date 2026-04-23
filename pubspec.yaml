@@ -9,11 +9,48 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  audioplayers: ^6.1.0
+  shared_preferences: ^2.3.2
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/icon.png
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/images/home_background.png
+    - assets/images/home_btn_start.png
+    - assets/images/home_btn_leaderboard.png
+    - assets/images/home_btn_how_to_play.png
+    - assets/images/player.png
+    - assets/images/attack_note_1.gif
+    - assets/images/attack_note_2.gif
+    - assets/images/attack_note_3.gif
+    - assets/images/attack_note_4.gif
+    - assets/images/attack_note_5.gif
+    - assets/images/guard_note_1.png
+    - assets/images/game_bg_1.png
+    - assets/images/game_bg_2.jpg
+    - assets/images/game_bg_3.jpg
+    - assets/images/game_bg_4.jpg
+    - assets/images/game_bg_5.jpg
+    - assets/images/game_bg_6.jpg
+    - assets/images/game_bg_7.jpg
+    - assets/images/game_bg_8.jpg
+    - assets/images/decision_boundary.png
+    - assets/images/muntjac.png
+    - assets/audio/attack_note_1.mp3
+    - assets/audio/attack_note_2.mp3
+    - assets/audio/attack_note_3.mp3
+    - assets/audio/attack_note_4.mp3
+    - assets/audio/attack_note_5.mp3
+    - assets/audio/Button_Mash_Emergency.mp3
+    - assets/images/icon.png
