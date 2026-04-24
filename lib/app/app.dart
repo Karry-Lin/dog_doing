@@ -40,6 +40,13 @@ class _DaoDunAppState extends State<DaoDunApp> with WidgetsBindingObserver {
       _bgm = AudioPlayer();
       final initial = widget.gameSettings.load();
       unawaited(_syncBgm(initial));
+      // 首幀後再試一次：部分平台在 `initState` 立即 `play` 會失敗，但設定值仍為預設 100%。
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted || _bgm == null) {
+          return;
+        }
+        unawaited(_syncBgm(widget.gameSettings.load()));
+      });
     }
   }
 
