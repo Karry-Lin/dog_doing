@@ -1,3 +1,4 @@
+import 'package:audioplayers/audioplayers.dart';
 import 'package:dog_doing/app/app.dart';
 import 'package:dog_doing/data/game_settings_repository.dart';
 import 'package:dog_doing/data/leaderboard_service.dart';
@@ -18,6 +19,12 @@ Future<void> main() async {
       systemNavigationBarContrastEnforced: false,
     ),
   );
+  // 讓 BGM 與遊戲內多個短音效共用音訊焦點，避免 Android 上短音效一播就把背景樂打斷。
+  try {
+    await AudioPlayer.global.setAudioContext(
+      AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers).build(),
+    );
+  } catch (_) {}
   final prefs = await SharedPreferences.getInstance();
   final leaderboard = LeaderboardService(prefs);
   final gameSettings = GameSettingsRepository(prefs);
