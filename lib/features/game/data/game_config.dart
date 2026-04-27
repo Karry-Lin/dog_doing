@@ -1,4 +1,4 @@
-import 'package:dog_doing/features/game/game_models.dart';
+import 'package:dog_doing/features/game/data/game_models.dart';
 
 class MotionStageWeights {
   const MotionStageWeights({required this.startSecond, required this.weights});

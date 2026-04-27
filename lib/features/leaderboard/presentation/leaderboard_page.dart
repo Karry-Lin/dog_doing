@@ -1,5 +1,5 @@
-import 'package:dog_doing/data/leaderboard_entry.dart';
-import 'package:dog_doing/data/leaderboard_service.dart';
+import 'package:dog_doing/features/leaderboard/data/leaderboard_entry.dart';
+import 'package:dog_doing/features/leaderboard/data/leaderboard_service.dart';
 import 'package:flutter/material.dart';
 
 /// 以彈窗顯示本地排行榜。

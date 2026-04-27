@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:audioplayers/audioplayers.dart';
-import 'package:dog_doing/data/game_settings_repository.dart';
-import 'package:dog_doing/data/leaderboard_service.dart';
-import 'package:dog_doing/features/home/home_page.dart';
+import 'package:dog_doing/core/data/game_settings_repository.dart';
+import 'package:dog_doing/features/home/presentation/home_page.dart';
+import 'package:dog_doing/features/leaderboard/data/leaderboard_service.dart';
 import 'package:flutter/material.dart';
 
 /// 背景音樂資產（相對於 `pubspec.yaml` 的 `assets/` 目錄）。

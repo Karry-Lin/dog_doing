@@ -1,13 +1,13 @@
 import 'dart:async';
 import 'dart:math' as math;
 
-import 'package:dog_doing/data/game_settings_repository.dart';
-import 'package:dog_doing/data/leaderboard_service.dart';
-import 'package:dog_doing/features/game/game_page.dart';
-import 'package:dog_doing/features/home/home_assets.dart';
-import 'package:dog_doing/features/home/home_settings_dialog.dart';
-import 'package:dog_doing/features/how_to_play/how_to_play_page.dart';
-import 'package:dog_doing/features/leaderboard/leaderboard_page.dart';
+import 'package:dog_doing/core/data/game_settings_repository.dart';
+import 'package:dog_doing/features/game/presentation/game_page.dart';
+import 'package:dog_doing/features/home/presentation/home_assets.dart';
+import 'package:dog_doing/features/home/presentation/home_settings_dialog.dart';
+import 'package:dog_doing/features/how_to_play/presentation/how_to_play_page.dart';
+import 'package:dog_doing/features/leaderboard/data/leaderboard_service.dart';
+import 'package:dog_doing/features/leaderboard/presentation/leaderboard_page.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatefulWidget {

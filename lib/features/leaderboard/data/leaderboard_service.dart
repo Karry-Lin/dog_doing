@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:dog_doing/data/leaderboard_entry.dart';
+import 'package:dog_doing/features/leaderboard/data/leaderboard_entry.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

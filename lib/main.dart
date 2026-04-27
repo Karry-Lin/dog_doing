@@ -1,7 +1,7 @@
 import 'package:audioplayers/audioplayers.dart';
 import 'package:dog_doing/app/app.dart';
-import 'package:dog_doing/data/game_settings_repository.dart';
-import 'package:dog_doing/data/leaderboard_service.dart';
+import 'package:dog_doing/core/data/game_settings_repository.dart';
+import 'package:dog_doing/features/leaderboard/data/leaderboard_service.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';

@@ -1,12 +1,12 @@
 import 'dart:async';
 import 'dart:math' as math;
 
-import 'package:dog_doing/data/leaderboard_service.dart';
-import 'package:dog_doing/features/game/game_config.dart';
-import 'package:dog_doing/features/leaderboard/leaderboard_page.dart';
-import 'package:dog_doing/features/game/game_controller.dart';
-import 'package:dog_doing/features/game/game_models.dart';
-import 'package:dog_doing/features/game/spawn_sfx_player.dart';
+import 'package:dog_doing/features/game/data/game_config.dart';
+import 'package:dog_doing/features/game/data/game_models.dart';
+import 'package:dog_doing/features/game/presentation/game_controller.dart';
+import 'package:dog_doing/features/game/presentation/spawn_sfx_player.dart';
+import 'package:dog_doing/features/leaderboard/data/leaderboard_service.dart';
+import 'package:dog_doing/features/leaderboard/presentation/leaderboard_page.dart';
 import 'package:flutter/material.dart';
 
 GameConfig _sessionGameConfig({int? randomSeed}) {

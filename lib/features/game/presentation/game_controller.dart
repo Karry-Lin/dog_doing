@@ -1,10 +1,10 @@
 import 'dart:math';
 
-import 'package:dog_doing/features/game/game_config.dart';
-import 'package:dog_doing/features/game/game_models.dart';
-import 'package:dog_doing/features/game/motion_profiles.dart';
-import 'package:dog_doing/features/game/note_asset_library.dart';
-import 'package:dog_doing/features/game/spawn_director.dart';
+import 'package:dog_doing/features/game/data/game_config.dart';
+import 'package:dog_doing/features/game/data/game_models.dart';
+import 'package:dog_doing/features/game/data/note_asset_library.dart';
+import 'package:dog_doing/features/game/presentation/motion_profiles.dart';
+import 'package:dog_doing/features/game/presentation/spawn_director.dart';
 
 class GameController {
   GameController({

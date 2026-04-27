@@ -1,5 +1,5 @@
-import 'package:dog_doing/data/game_settings_repository.dart';
-import 'package:dog_doing/data/leaderboard_service.dart';
+import 'package:dog_doing/core/data/game_settings_repository.dart';
+import 'package:dog_doing/features/leaderboard/data/leaderboard_service.dart';
 import 'package:flutter/material.dart';
 
 /// 與首頁／說明彈窗一致的深色＋金屬邊框風格；回傳新設定，取消則 `null`。
