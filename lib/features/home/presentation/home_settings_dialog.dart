@@ -342,9 +342,6 @@ class _LeaderboardClearRow extends StatelessWidget {
 
   final VoidCallback onPressed;
 
-  static const _kDangerPillBorder = Color(0xFF7A4A4A);
-  static const _kDangerPillBg = Color(0xFF1C1418);
-
   @override
   Widget build(BuildContext context) {
     return Semantics(
