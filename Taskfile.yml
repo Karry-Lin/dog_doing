@@ -1,0 +1,37 @@
+version: '3'
+
+tasks:
+  analyze:
+    desc: Run Flutter analyze
+    cmds:
+      - flutter analyze
+
+  web:
+    desc: Run the app in Chrome for mobile-stage testing
+    cmds:
+      - flutter run -d chrome
+
+  web-server:
+    desc: Run the app on local web server for automation
+    cmds:
+      - flutter run -d web-server --web-port 7357
+
+  app:
+    desc: Run the app on a connected mobile device or emulator
+    cmds:
+      - flutter run -d emulator-5554
+
+  app-phone:
+    desc: Run the app on a connected mobile device
+    cmds:
+      - flutter run -d R5CW20HYQ2Y
+
+  apk:
+    desc: Build a debug APK for local testing
+    cmds:
+      - flutter build apk --debug
+
+  apk-release:
+    desc: Build a release APK for distribution
+    cmds:
+      - flutter build apk --release
